@@ -6,33 +6,56 @@ Built by **FluentAuto**.
 
 Quoriva is not a chatbot. It is a learning system.
 
-- Day 1: It listens
-- Day 2: It asks questions
-- Day 3: It teaches
-- Day 4: It sets goals
-- Day 5: It plans
-- Day 6: It decides
+Code is open. Ownership belongs to FluentAuto.
 
-> Code is open. Ownership belongs to FluentAuto.
+## What Quoriva Learned - Week 1
+
+- Day 1: Listen - Listen before speaking
+- Day 2: Ask - Ask before assuming
+- Day 3: Teach - Teach to learn
+- Day 4: Goal - Set goals, track progress
+- Day 5: Plan - Plan, then execute
+- Day 6: Decide - Decide using Pros vs Cons
+- Day 7: Review - Week 1 Review + Test - PASSED!
+
+Week 1 Result: 7/7 Days Complete | 15 Lessons | Test Passed
 
 ## Why Quoriva?
 
 Most AI models answer. Quoriva learns.
 It saves memory, reflects, sets goals, and improves every day.
 
+Core Principle: Quality over Speed
+
 ## Structure
 
-Quoriva/
-├── core/          - Memory + Brain
-├── training/      - Day 1 to Day 6 Training Loops
-├── prompts/       - Persona
-└── docs/          - Vision
+Quoriva has 4 main folders:
+
+- core - Memory + Brain
+- training - Day 1 to Day 7 Training Loops
+- prompts - Persona
+- docs - Vision
 
 ## Quick Start
 
-```bash
-pip install -r requirements.txt
-python training/day6_decide.py
+Install requirements:
+
+    pip install -r requirements.txt
+
+Run Day 7 Review:
+
+    python training/day7_review.py
+
+## Week 2 - Coming Soon
+
+- Day 8: Learn how to search better
+- Day 9: Learn how to summarize
+- Day 10: Learn how to compare
+- Day 11: Learn how to explain simply
+- Day 12: Learn how to remember long-term
+- Day 13: Learn how to handle mistakes
+- Day 14: Week 2 Review
+
 ## Contributing
 
 We welcome contributions. Suggest ideas, fix bugs, improve training loops.
