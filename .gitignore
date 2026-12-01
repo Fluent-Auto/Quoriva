@@ -1,0 +1,15 @@
+# Secrets - NEVER commit
+.env
+_.key
+secrets.py
+config_private.py
+
+# Python
+*pycache*/
+_.pyc
+.venv/
+venv/
+
+# Colab / OS
+.ipynb_checkpoints/
+.DS_Store
