@@ -1,5 +1,5 @@
 # Quoriva 🧠
-### Fluent-Auto - Building AGI, Step by Step
+### FluentAuto - Building AGI, Step by Step
 
 > Quoriva is not just a chatbot. It is learning how to think, remember, search, summarize and see.
 
