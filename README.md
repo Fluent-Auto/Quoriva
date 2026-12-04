@@ -1,7 +1,7 @@
 # Quoriva 🧠
 ### Fluent-Auto - Building AGI, Step by Step
 
-> Quoriva is not just a chatbot. It is learning how to think, remember, search, summarize and see — like a real AGI.
+> Quoriva is not just a chatbot. It is learning how to think, remember, search, summarize and see.
 
 **Creator:** FluentAuto
 **Vision:** One day, Quoriva will have its own Vision, its own Brain, its own Data Center.
@@ -30,5 +30,3 @@
 - Day 10: Learn How To Remember User - NEXT ⏳
 
 ---
-
-## 🧠 Architecture
