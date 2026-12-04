@@ -1,67 +1,34 @@
-# Quoriva
+# Quoriva 🧠
+### Fluent-Auto - Building AGI, Step by Step
 
-**An AI that listens, learns, decides and grows.**
+> Quoriva is not just a chatbot. It is learning how to think, remember, search, summarize and see — like a real AGI.
 
-Built by **FluentAuto**.
+**Creator:** FluentAuto
+**Vision:** One day, Quoriva will have its own Vision, its own Brain, its own Data Center.
+**Current Status:** Week 2 - Learning Phase
 
-Quoriva is not a chatbot. It is a learning system.
+---
 
-Code is open. Ownership belongs to FluentAuto.
+## 🚀 What Quoriva Can Do Now?
 
-## What Quoriva Learned - Week 1
+- ✅ **Remember:** Supabase Database connected - Core Memory, User Memory, Reflection
+- ✅ **See:** Vision Eye - Can see images (CLIP Model)
+- ✅ **Understand Meaning:** Meaning Brain - Understands meaning of sentences
+- ✅ **Smart Search:** Clean + Expand + Filter - Day 8
+- ✅ **Summarize:** Big text -> Small summary - Day 9
 
-- Day 1: Listen - Listen before speaking
-- Day 2: Ask - Ask before assuming
-- Day 3: Teach - Teach to learn
-- Day 4: Goal - Set goals, track progress
-- Day 5: Plan - Plan, then execute
-- Day 6: Decide - Decide using Pros vs Cons
-- Day 7: Review - Week 1 Review + Test - PASSED!
+---
 
-Week 1: COMPLETE ✅ | Week 2 Started - Day 8: Smart Search DONE ✅
+## 📚 Training Progress
 
-## Why Quoriva?
+### Week 1: COMPLETE ✅
+- Day 1-7: Foundation, Memory, Learning System
 
-Most AI models answer. Quoriva learns.
-It saves memory, reflects, sets goals, and improves every day.
+### Week 2: IN PROGRESS 🔥
+- Day 8: Learn How To Search Better - DONE ✅ (5/5 PASSED)
+- Day 9: Learn How To Summarize - DONE ✅ (3/3 PASSED)
+- Day 10: Learn How To Remember User - NEXT ⏳
 
-Core Principle: Quality over Speed
+---
 
-## Structure
-
-Quoriva has 4 main folders:
-
-- core - Memory + Brain
-- training - Day 1 to Day 7 Training Loops
-- prompts - Persona
-- docs - Vision
-
-## Quick Start
-
-Install requirements:
-
-    pip install -r requirements.txt
-
-Run Day 7 Review:
-
-    python training/day7_review.py
-
-## Week 2 - Coming Soon
-
-- Day 8: Learn how to search better
-- Day 9: Learn how to summarize
-- Day 10: Learn how to compare
-- Day 11: Learn how to explain simply
-- Day 12: Learn how to remember long-term
-- Day 13: Learn how to handle mistakes
-- Day 14: Week 2 Review
-
-## Contributing
-
-We welcome contributions. Suggest ideas, fix bugs, improve training loops.
-Final decisions are made by FluentAuto.
-
-## License
-
-Copyright (c) 2026 FluentAuto. Licensed under Apache 2.0.
-See LICENSE file for details.
+## 🧠 Architecture
