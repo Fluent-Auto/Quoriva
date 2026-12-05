@@ -25,8 +25,9 @@
 - Day 1-7: Foundation, Memory, Learning System
 
 ### Week 2: IN PROGRESS 🔥
-- Day 8: Learn How To Search Better - DONE ✅ (5/5 PASSED)
-- Day 9: Learn How To Summarize - DONE ✅ (3/3 PASSED)
-- Day 10: Learn How To Remember User - NEXT ⏳
+- Day 8: Learn How To Search Better - DONE ✅ 
+- Day 9: Learn How To Summarize - DONE ✅ 
+- Day 10: Learn How To Remember User - DONE ✅
+- Day 11: Learn How To Plan - (coming...) 
 
 ---
