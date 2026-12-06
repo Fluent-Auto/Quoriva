@@ -9,16 +9,6 @@
 
 ---
 
-## 🚀 What Quoriva Can Do Now?
-
-- ✅ **Remember:** Supabase Database connected - Core Memory, User Memory, Reflection
-- ✅ **See:** Vision Eye - Can see images (CLIP Model)
-- ✅ **Understand Meaning:** Meaning Brain - Understands meaning of sentences
-- ✅ **Smart Search:** Clean + Expand + Filter - Day 8
-- ✅ **Summarize:** Big text -> Small summary - Day 9
-
----
-
 ## 📚 Training Progress
 
 ### Week 1: COMPLETE ✅
@@ -28,6 +18,7 @@
 - Day 8: Learn How To Search Better - DONE ✅ 
 - Day 9: Learn How To Summarize - DONE ✅ 
 - Day 10: Learn How To Remember User - DONE ✅
-- Day 11: Learn How To Plan - (coming...) 
+- Day 11: Learn How To Plan - DONE ✅
+- Day 12: Learn How To Say No To Wrong Info - (coming...)
 
 ---
