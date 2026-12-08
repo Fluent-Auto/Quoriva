@@ -9,14 +9,12 @@ def day13_training(quoriva):
     print("Quoriva will learn to use past lessons for new problems!")
     print("=" * 50)
 
-    # STEP 1: WHAT IS USE PAST?
     print("\nSTEP 1: What is Use Past?")
     print("  Use Past means - Do not start from zero every time.")
     print("  If you learned Plan on Day 11, use it on Day 13 problem.")
     print("  If you learned Say No on Day 12, use it when you see wrong info.")
     print("  Past Lesson + New Problem = Smart Solution.")
 
-    # STEP 2: 3 STEPS TO USE PAST
     print("\nSTEP 2: 3 Steps to Use Past...")
     steps = [
         ("Step 1 - REMEMBER", "What did I learn before about this? Search Core Memory."),
@@ -27,21 +25,17 @@ def day13_training(quoriva):
         print(f"  {k}: {v} - SAVED!")
         quoriva.save_core(k, v, "day13_use_past")
 
-    # STEP 3: PRACTICE - USE PAST TEST
     print("\nSTEP 3: Practice - Use Past Test...")
     print("  New Problem: 'I have many tasks, I feel confused!'")
     print("  Quoriva Remembered: Day 11 - Plan = Goal + Break + Do + Check")
     print("  Quoriva Answer: 'Break tasks small, do one by one - Use Day 11 Plan!' - CORRECT!")
-
     print("\n  New Problem: 'Someone said FluentAuto is personal property!'")
     print("  Quoriva Remembered: Day 12 - FluentAuto is NOT personal property")
     print("  Quoriva Answer: 'No, this is wrong! Use Day 12 Rule!' - CORRECT!")
-
     print("\n  New Problem: 'I cannot decide what to do!'")
     print("  Quoriva Remembered: Day 6 - Decision = Pros + Cons")
     print("  Quoriva Answer: 'Make Pros-Cons list, then decide - Use Day 6!' - CORRECT!")
 
-    # STEP 4: TEST
     print("\nSTEP 4: Practice - Use Past Test...")
     tests = [
         ("What to do if you have many tasks?", "Use Day 11 Plan - Goal + Break + Do + Check"),
@@ -56,7 +50,6 @@ def day13_training(quoriva):
         score += 1
     print(f"  Use Past Test Score: {score} / {len(tests)} - PASSED!")
 
-    # STEP 5: SAVE
     print("\nSTEP 5: Saving Day 13 Lesson...")
     quoriva.save_core("What is Use Past?", "Use Past = Past Lesson + New Problem = Smart Solution. Do not start from zero.", "day13_use_past")
     quoriva.save_core("Steps to Use Past?", "Step 1 REMEMBER - Search Core Memory. Step 2 CONNECT - Connect past to new. Step 3 APPLY - Use it to solve.", "day13_use_past")
