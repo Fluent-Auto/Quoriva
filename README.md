@@ -20,7 +20,7 @@
 - Day 10: Learn How To Remember User - DONE ✅
 - Day 11: Learn How To Plan - DONE ✅
 - Day 12: Learn How To Say No To Wrong Info - DONE ✅
-- Day 13:  Learn How To Remember And Use Past - (coming...)
+- Day 13:  Learn How To Remember And Use Past - DONE ✅
 - Day 14: Learn How To Think Before Answering - (coming...)
 
 ---
