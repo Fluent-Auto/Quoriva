@@ -4,8 +4,8 @@
 > Quoriva is not just a chatbot. It is learning how to think, remember, search, summarize and see.
 
 **Creator:** FluentAuto
-**Vision:** One day, Quoriva will have its own Vision, its own Brain, its own Data Center.
-**Current Status:** Week 2 - Learning Phase
+**Vision:** One day, Quoriva will have its own Vision.
+**Current Status:** Week 3 
 
 ---
 
