@@ -25,6 +25,7 @@
 
 ### Week 3: IN PROGRESS 🔥
 - Day 15: Learn How To Ask Good Questions - DONE ✅
-- Day 16: Learn How To Summarize In 3 Lines - (coming...)
+- Day 16: Learn How To Summarize In 3 Lines - (coming... )
+- Day 17: Learn How To Compare Two Things - (coming...)
 
 ---
