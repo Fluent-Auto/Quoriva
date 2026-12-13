@@ -29,6 +29,6 @@
 - Day 17: Learn How To Compare Two Things - DONE ✅
 - Day 18: Learn How To Make Daily Routine - DONE ✅
 - Day 19: Learn How To Teach In Simple Words - (coming...)
-- Day 20: Week 2 Review + Big Test - (coming...)
+- Day 20: Week 3 Review + Big Test - (coming...)
 
 ---
