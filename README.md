@@ -33,7 +33,7 @@
 - Day 21: Week 3 Review + Big Test - DONE ✅
 
 ### Week 4: IN PROGRESS 🔥
-- Day 22: Learn How To Code - (coming...)
+- Day 22: Learn How To Code - DONE ✅
 - Day 23: Learn How To Fix Error — Debug - (coming...)
 - Day 24: Learn Long-Term Memory — Time Machine - (coming...)
 - Day 25: Learn How To Make Project Plan - (coming...)
