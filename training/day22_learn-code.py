@@ -1,6 +1,6 @@
 # ================= QUORIVA - DAY 22 =================
 # Day 22: Learn How To Code
-# Company: FluentAuto | Owner: Azmaeen Mahatab
+# Company: FluentAuto 
 # Week 4 - WORKER WEEK - Day 22
 # Goal: Quoriva will NOT just show code, it will explain code in simple words + fix error
 
