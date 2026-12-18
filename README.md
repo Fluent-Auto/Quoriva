@@ -34,7 +34,7 @@
 
 ### Week 4: IN PROGRESS 🔥
 - Day 22: Learn How To Code - DONE ✅
-- Day 23: Learn How To Fix Error — Debug - (coming...)
+- Day 23: Learn How To Fix Error — Debug - DONE ✅
 - Day 24: Learn Long-Term Memory — Time Machine - (coming...)
 - Day 25: Learn How To Make Project Plan - (coming...)
 - Day 26: Learn How To Check Truth — Fact Check - (coming...)
