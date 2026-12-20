@@ -1,3 +1,4 @@
+# ================= DAY 25 TRAINING =================
 DAY25_LESSONS = [
     ("What is Project Plan?", "Project Plan = Goal + Deadline + Steps by day + Risk + First step today. Big work becomes small steps.", "day25_project"),
     ("How to break a project?", "Break project into 5 parts: 1. Understand 2. Make basic 3. Add features 4. Test 5. Launch and improve.", "day25_project"),
