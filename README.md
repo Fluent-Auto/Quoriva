@@ -37,7 +37,7 @@
 - Day 23: Learn How To Fix Error — Debug - DONE ✅
 - Day 24: Learn Long-Term Memory — Time Machine - DONE ✅
 - Day 25: Learn How To Make Project Plan - DONE ✅
-- Day 26: Learn How To Check Truth — Fact Check - (coming...)
+- Day 26: Learn How To Check Truth — Fact Check - DONE ✅
 - Day 27: Learn How To Speak Like Human - (coming...)
 - Day 28: Week 4 Big Test + Product Test - (coming...)
 ---
