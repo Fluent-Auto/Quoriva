@@ -32,12 +32,21 @@
 - Day 20: Learn How To Save Money - DONE ✅ 
 - Day 21: Week 3 Review + Big Test - DONE ✅
 
-### Week 4: IN PROGRESS 🔥
+### Week 4: COMPLETE ✅
 - Day 22: Learn How To Code - DONE ✅
 - Day 23: Learn How To Fix Error — Debug - DONE ✅
 - Day 24: Learn Long-Term Memory — Time Machine - DONE ✅
 - Day 25: Learn How To Make Project Plan - DONE ✅
 - Day 26: Learn How To Check Truth — Fact Check - DONE ✅
 - Day 27: Learn How To Speak Like Human - DONE ✅
-- Day 28: Week 4 Big Test + Product Test - (coming...)
+- Day 28: Week 4 Big Test + Product Test - DONE ✅
+
+### Week 5: IN PROGRESS 🔥
+- Day 29: Unknown Question - (coming...)
+- Day 30: Language - (coming...)
+- Day 31: Exact Personal Memory - (coming...)
+- Day 32: Conversation Context - (coming...)
+- Day 33: Proactive Reminder - (coming...)
+- Day 34: Learn From Mistake - (coming...)
+- Day 35: Week 5 Big Test - (coming...)
 ---
