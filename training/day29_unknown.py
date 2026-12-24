@@ -14,7 +14,8 @@ def is_personal_question(text):
 def is_nonsense(text):
     words=re.findall(r"[a-zA-Z]+",text)
     if not words: return False
-    return all(len(w)>=5 and not re.search(r"[aeiouAEIOU]",w) for w in words)
+    # Keyboard smash has almost no vowels: asdfgh = 1/6, xyzqq = 0/5
+    return any(len(w)>=5 and sum(1 for c in w.lower() if c in "aeiou")/len(w) < 0.2 for w in words)
 def not_sure_reply(text,reason="personal"):
     if reason=="personal":
         return f"**NOT SURE**\n\nI don't have proof for this in my memory: \"{text}\"\nI will not invent your personal information.\n\nWill you teach me? Write like this:\nRemember: my secret code is 1234"
