@@ -43,7 +43,7 @@
 
 ### Week 5: IN PROGRESS 🔥
 - Day 29: Unknown Question - DONE ✅
-- Day 30: Language - (coming...)
+- Day 30: Language - DONE ✅
 - Day 31: Exact Personal Memory - (coming...)
 - Day 32: Conversation Context - (coming...)
 - Day 33: Proactive Reminder - (coming...)
