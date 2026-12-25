@@ -7,13 +7,15 @@ def detect_language(text):
     if re.search(r"[\u3040-\u30FF]", text): return "ja"
     if re.search(r"[\uAC00-\uD7AF]", text): return "ko"
     if re.search(r"[\u4E00-\u9FFF]", text): return "zh"
-    try:
-        from deep_translator import GoogleTranslator
-        lang = GoogleTranslator(source="auto", target="en").detect(text)
-        if lang and lang != "en":
-            return lang
-    except Exception:
-        pass
+    low = " " + text.lower() + " "
+    hints = {"fr": [" je ", " suis ", " merci ", " aujourd", " bonjour "],
+             "es": [" yo ", " estoy ", " gracias ", " hola ", " hoy "],
+             "de": [" ich ", " bin ", " danke ", " heute ", " und "],
+             "pt": [" eu ", " estou ", " obrigado ", " hoje "],
+             "it": [" io ", " sono ", " grazie ", " oggi "]}
+    for code, words in hints.items():
+        if any(w in low for w in words):
+            return code
     return "en"
 
 def ask(quoriva, text):
@@ -21,10 +23,10 @@ def ask(quoriva, text):
     lang = detect_language(text)
     if lang == "en":
         return quoriva.think(text)
-    english = translate_text(text, "en")
+    english = translate_text(text, "en", source_lang=lang)
     print(f"[Translator: {lang} -> en] {english}")
     answer = quoriva.think(english)
-    return translate_text(answer, lang)
+    return translate_text(answer, lang, source_lang="en")
 
 DAY30_LESSONS = """
 What is All Language? | All Language = User speaks any language, Translator turns it to English, Quoriva thinks, Translator turns answer back.
