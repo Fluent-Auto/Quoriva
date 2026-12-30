@@ -41,12 +41,21 @@
 - Day 27: Learn How To Speak Like Human - DONE ✅
 - Day 28: Week 4 Big Test + Product Test - DONE ✅
 
-### Week 5: IN PROGRESS 🔥
+### Week 5: COMPLETE ✅
 - Day 29: Unknown Question - DONE ✅
 - Day 30: Language - DONE ✅
 - Day 31: Exact Personal Memory - DONE ✅
 - Day 32: Conversation Context - DONE ✅
 - Day 33: Proactive Reminder - DONE ✅
 - Day 34: Learn From Mistake - DONE ✅
-- Day 35: Week 5 Big Test - (coming...)
+- Day 35: Week 5 Big Test - DONE ✅
+
+### Week 6: IN PROGRESS 🔥
+- Day 36: Fast Start - (coming...)
+- Day 37: Own Lesson First - (coming...)
+- Day 38: Multi-User - (coming...)
+- Day 39: Diary Timeline - (coming...)
+- Day 40: Privacy Control - (coming...)
+- Day 41: Simple Web UI - (coming...)
+- Day 42: Week 6 Big Test - (coming...)
 ---
