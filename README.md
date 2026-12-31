@@ -51,7 +51,7 @@
 - Day 35: Week 5 Big Test - DONE ✅
 
 ### Week 6: IN PROGRESS 🔥
-- Day 36: Fast Start - (coming...)
+- Day 36: Fast Start - DONE ✅
 - Day 37: Own Lesson First - (coming...)
 - Day 38: Multi-User - (coming...)
 - Day 39: Diary Timeline - (coming...)
