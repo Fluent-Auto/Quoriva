@@ -52,7 +52,7 @@
 
 ### Week 6: IN PROGRESS 🔥
 - Day 36: Fast Start - DONE ✅
-- Day 37: Own Lesson First - (coming...)
+- Day 37: Own Lesson First - DONE ✅
 - Day 38: Multi-User - (coming...)
 - Day 39: Diary Timeline - (coming...)
 - Day 40: Privacy Control - (coming...)
